@@ -1,0 +1,144 @@
+#: locale=en
+
+## Action
+
+### PDF
+PopupPDFBehaviour_C6703223_DE36_BC2C_41E1_935E7727B8B3.url = files/Level%203%20Nursing%20Station_en.pdf
+PopupPDFBehaviour_FE9DDD55_DE32_8414_41E7_F9524106B90F.url = files/Level%203%20Nursing%20Station_en.pdf
+PopupPDFBehaviour_C7AD3B01_DE35_8DED_41E4_4310F5F3C92E.url = files/Tech%20Room%20Scan_en.pdf
+PopupPDFBehaviour_FEE33D5A_DE32_841C_41C8_271DA3ED0AF2.url = files/Tech%20Room%20Scan_en.pdf
+PopupPDFBehaviour_FEE38D58_DE32_841C_41DE_D6A7E4419492.url = files/Third%20floor%20medication%20room%20_en.pdf
+PopupPDFBehaviour_C61AA88B_DE37_8CFC_41EB_24C523FDDB96.url = files/Third%20floor%20medication%20room%20_en.pdf
+
+### URL
+LinkBehaviour_C60E4749_DA49_78EF_41A3_E8CD2AB1D997.source = https://app.sketchup.com/share/tc/northAmerica/1--jZL4k1Wg?stoken=TSc54WkJ2yJRj1_1N-jyYXPAA2t7FFqyCrL1wNoW1Y0S8bJ05qmfuD19-EUR4asj&source=iPad
+LinkBehaviour_C1823C09_DA3B_286C_41E3_80C82A65721E.source = https://app.sketchup.com/share/tc/northAmerica/Mdec6kqYdzY?stoken=va1jxS94EzZxNZIeOqsLbpm5sjPkPR7onJ4TaDhqtz7ws0i5NEQdatJVYkpSI3Wb&source=iPad
+LinkBehaviour_C19C220E_DA49_D864_41EA_6E8BE93D7A21.source = https://app.sketchup.com/share/tc/northAmerica/s49-3XXHb9w?stoken=ZAjZ48Q6XfQHemc8x4RKldXdZ2JsRy8k3iPVeevs2C19NJXwa4G1Uoe3Hp-ue0X1&source=iPad
+LinkBehaviour_CC39DC02_DE6E_8BEC_41C1_EC7EC326895E.source = https://app.sketchup.com/share/tc/northAmerica/z3j_mm8Rf58?stoken=zXUibOWJt-OZuyo8o1HYtcO56ND8nadIW3U2hijU68RkpaWDiP8gAr7HZKePrbAd&source=iPad
+LinkBehaviour_2879CE1B_048F_40F7_4183_BECC787CFA4A.source = https://canvas.io/viewer/DcU04aGm
+WebFrame_C2B2149D_A0C2_E5CF_41D9_163CD17E9AD8_mobile.url = https://maps.google.com/maps?output=embed&center=48.624289,-123.4402133&z=17&q=Homewood+Ravensview
+WebFrame_C2B2149D_A0C2_E5CF_41D9_163CD17E9AD8.url = https://maps.google.com/maps?output=embed&center=48.624289,-123.4402133&z=17&q=Homewood+Ravensview
+LinkBehaviour_FE9C7D4F_DE32_8474_41BE_7413932BF93E.source = https://modbuilt.ca/
+LinkBehaviour_C6F0F77D_A0C7_634E_41D4_B7D5F0DA7F26.source = https://modbuilt.ca/
+LinkBehaviour_C9C22236_A0C2_BCDD_41CB_49F7B49E2DA8.source = https://modbuilt.ca/contact/
+LinkBehaviour_C0E2BDD2_DE32_846F_41E9_5308A86AB38C.source = https://modbuilt.ca/contact/
+LinkBehaviour_FEEAFD7F_DE32_8414_41DA_3644DFBB5400.source = https://www.youtube.com/@Modbuilt
+LinkBehaviour_C2E8D001_DE75_9BEF_41DE_8E44071CEF7A.source = https://www.youtube.com/@Modbuilt
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_C621DC97_DA48_E864_41D1_51A434B79E2A.text = View 3D CAD Model
+QuadHotspotPanoramaOverlayTextImage_CCA2819A_DE6F_7C1F_41EB_BED9E75CBE4A.text = View 3D CAD Model
+QuadHotspotPanoramaOverlayTextImage_CDCE6C6E_DE13_8434_41D8_7CB8AF13C99D.text = View 3D CAD Model
+HotspotPanoramaOverlayTextImage_344249C2_14E1_4FCD_41A2_2C528314E4F9.text = View 3D CAD Model
+
+## Media
+
+### Image
+imlevel_CA806AA0_DE32_8C2C_41C3_2FFC769D895B.url = media/panorama_2FB46664_058E_C151_4155_3ABEF770ABC4_HS_lkxlsmt8_en.webp
+imlevel_CD7E0B64_DE32_8C34_41C8_7D4A98914DC4.url = media/panorama_2FB738A4_058E_C1D1_4185_DF936CF95138_HS_t3otewqj_en.webp
+imlevel_CD9A7CDF_DE32_8415_41E8_212EBB1137F0.url = media/panorama_2FB7522B_0589_40D7_4199_B9D5E08A1DDD_HS_qam6unw4_en.webp
+imlevel_CD9F5D5A_DE32_841C_41D2_3538FC8C0A83.url = media/panorama_2FB7A5AC_0589_43D1_4171_570CE8A51DF8_HS_t8ddqiy2_en.webp
+
+### Title
+panorama_2C58798A_058A_C3D1_416B_132058F2F60D.label = Dispense Room
+panorama_2FB738A4_058E_C1D1_4185_DF936CF95138.label = Medication room
+panorama_2FB7522B_0589_40D7_4199_B9D5E08A1DDD.label = Nursing Station
+panorama_2FB46664_058E_C151_4155_3ABEF770ABC4.label = Room Number 1
+panorama_2FB7A5AC_0589_43D1_4171_570CE8A51DF8.label = Tech Room
+
+## Skin
+
+### Button
+Button_F01877F7_C7BF_4BBD_41BB_741602CF73DC_mobile.label = BACK
+Button_F01877F7_C7BF_4BBD_41BB_741602CF73DC.label = BACK
+Button_9E60A789_BF74_CC54_4195_FDD694FEA581.label = Bathroom 
+Button_9E60A789_BF74_CC54_4195_FDD694FEA581_mobile.pressedLabel = Bathroom 
+Button_9E60A789_BF74_CC54_4195_FDD694FEA581_mobile.label = Bathroom 
+Button_9E60A789_BF74_CC54_4195_FDD694FEA581.pressedLabel = Bathroom 
+Button_C3E093CB_A0CD_A34A_41E3_5EDCB9220B6B.label = Contact Us
+Button_C3E093CB_A0CD_A34A_41E3_5EDCB9220B6B_mobile.label = Contact Us
+Button_CCE5B1B3_DA4B_7BBC_41D3_CBD2083347E3_mobile.pressedLabel = Dispense room
+Button_CCE5B1B3_DA4B_7BBC_41D3_CBD2083347E3.pressedLabel = Dispense room
+Button_CCE5B1B3_DA4B_7BBC_41D3_CBD2083347E3.label = Dispense room
+Button_CCE5B1B3_DA4B_7BBC_41D3_CBD2083347E3_mobile.label = Dispense room
+Button_9E61C78C_BF74_CC6C_41D5_5413C0B6EFC7.label = Laundry room
+Button_9E61C78C_BF74_CC6C_41D5_5413C0B6EFC7_mobile.label = Laundry room
+Button_9E61C78C_BF74_CC6C_41D5_5413C0B6EFC7_mobile.pressedLabel = Laundry room
+Button_9E61C78C_BF74_CC6C_41D5_5413C0B6EFC7.pressedLabel = Laundry room
+Button_C9706AE7_DE36_8C34_41E4_ED9619715DBB_mobile.label = Measurement Report >
+Button_C9706AE7_DE36_8C34_41E4_ED9619715DBB_mobile.pressedLabel = Measurement Report >
+Button_C9706AE7_DE36_8C34_41E4_ED9619715DBB.label = Measurement Report >
+Button_C9706AE7_DE36_8C34_41E4_ED9619715DBB.pressedLabel = Measurement Report >
+Button_9E67E788_BF74_CC54_41D0_56F2C1A46A69.label = Medication Room
+Button_9E67E788_BF74_CC54_41D0_56F2C1A46A69.pressedLabel = Medication Room
+Button_9E67E788_BF74_CC54_41D0_56F2C1A46A69_mobile.pressedLabel = Medication Room
+Button_9E67E788_BF74_CC54_41D0_56F2C1A46A69_mobile.label = Medication Room
+Button_C931228A_DE12_FCFF_41B6_D95946E63741_mobile.label = Medication room
+Button_C931228A_DE12_FCFF_41B6_D95946E63741.pressedLabel = Medication room
+Button_C931228A_DE12_FCFF_41B6_D95946E63741.label = Medication room
+Button_C931228A_DE12_FCFF_41B6_D95946E63741_mobile.pressedLabel = Medication room
+Button_9E61578A_BF74_CC54_41D0_C54E5933CA42_mobile.pressedLabel = Nursing Station
+Button_C95B36AB_DE12_843C_41EA_E0A62D6157CE_mobile.label = Nursing Station 
+Button_C95B36AB_DE12_843C_41EA_E0A62D6157CE_mobile.pressedLabel = Nursing Station 
+Button_9E61578A_BF74_CC54_41D0_C54E5933CA42_mobile.label = Nursing Station 
+Button_9E61578A_BF74_CC54_41D0_C54E5933CA42.pressedLabel = Nursing Station Room
+Button_C95B36AB_DE12_843C_41EA_E0A62D6157CE.pressedLabel = Nursing Station Room
+Button_9E61578A_BF74_CC54_41D0_C54E5933CA42.label = Nursing Station Room
+Button_C95B36AB_DE12_843C_41EA_E0A62D6157CE.label = Nursing Station Room
+Button_9E61D78D_BF74_CC6C_41CD_0C36B72D93B2_mobile.label = Office
+Button_9E61D78D_BF74_CC6C_41CD_0C36B72D93B2_mobile.pressedLabel = Office
+Button_9E61D78D_BF74_CC6C_41CD_0C36B72D93B2.pressedLabel = Office
+Button_9E61D78D_BF74_CC6C_41CD_0C36B72D93B2.label = Office
+Button_7DBCA382_7065_343F_41DB_48D975E3D9EC.label = PANORAMA LIST
+Button_7DBCA382_7065_343F_41DB_48D975E3D9EC_mobile.label = PANORAMA LIST
+Button_C9483C72_DE12_842F_41E8_0BF4717FAE4D.label = Room Number 1
+Button_9E674786_BF74_CC5C_41BB_6474239E3CB2.pressedLabel = Room Number 1
+Button_C9483C72_DE12_842F_41E8_0BF4717FAE4D_mobile.pressedLabel = Room Number 1
+Button_C9483C72_DE12_842F_41E8_0BF4717FAE4D_mobile.label = Room Number 1
+Button_9E674786_BF74_CC5C_41BB_6474239E3CB2_mobile.label = Room Number 1
+Button_9E674786_BF74_CC5C_41BB_6474239E3CB2_mobile.pressedLabel = Room Number 1
+Button_9E674786_BF74_CC5C_41BB_6474239E3CB2.label = Room Number 1
+Button_C9483C72_DE12_842F_41E8_0BF4717FAE4D.pressedLabel = Room Number 1
+Button_C6AD9948_A0C5_6CB6_41A0_6866BA1D4565.pressedLabel = Stairs
+Button_C6AD9948_A0C5_6CB6_41A0_6866BA1D4565_mobile.pressedLabel = Stairs
+Button_C6AD9948_A0C5_6CB6_41A0_6866BA1D4565_mobile.label = Stairs
+Button_C6AD9948_A0C5_6CB6_41A0_6866BA1D4565.label = Stairs
+Button_CC147927_DA4B_E8A4_41DB_593C9F015BAF.label = Tech Room
+Button_CC147927_DA4B_E8A4_41DB_593C9F015BAF.pressedLabel = Tech Room
+Button_CC147927_DA4B_E8A4_41DB_593C9F015BAF_mobile.pressedLabel = Tech Room
+Button_CC147927_DA4B_E8A4_41DB_593C9F015BAF_mobile.label = Tech Room
+Button_C7FE9C6B_A0C2_A54B_41D8_55530F9E7468.pressedLabel = Workout room
+Button_C7FE9C6B_A0C2_A54B_41D8_55530F9E7468_mobile.pressedLabel = Workout room
+Button_C7FE9C6B_A0C2_A54B_41D8_55530F9E7468_mobile.label = Workout room
+Button_C7FE9C6B_A0C2_A54B_41D8_55530F9E7468.label = Workout room
+
+### Image
+Image_96B69E05_A78C_D184_41E1_803A3FC916F5.url = skin/Image_96B69E05_A78C_D184_41E1_803A3FC916F5_en.png
+Image_96B69E05_A78C_D184_41E1_803A3FC916F5_mobile.url = skin/Image_96B69E05_A78C_D184_41E1_803A3FC916F5_mobile_en.png
+Image_C3E123CB_A0CD_A34A_41D0_0FD2A39EAEC3.url = skin/Image_C3E123CB_A0CD_A34A_41D0_0FD2A39EAEC3_en.png
+Image_C3E123CB_A0CD_A34A_41D0_0FD2A39EAEC3_mobile.url = skin/Image_C3E123CB_A0CD_A34A_41D0_0FD2A39EAEC3_mobile_en.png
+
+### Multiline Text
+HTMLText_C3E163CB_A0CD_A34A_41D8_BD9DA5F3150D.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.8300000000000045vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.83vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.238649592549478vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.24vh;font-family:'Gucina';">About Company</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.48vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.48vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.48vh;font-family:'Gucina';">We provide excellent craftmanship backed by our one year warranty.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.2118742724097777vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:2.21vh;font-family:'Gucina';"><B>So many times we have heard horror stories about bad workmanship from other companies or the inability to provide accountability for their work and the quality.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.21vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.2118742724097777vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:2.21vh;font-family:'Gucina';"><B>The difference between us and the rest is that we take pride in our work and treat it as if it was our own. </B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.21vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.2118742724097777vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:2.21vh;font-family:'Gucina';"><B>When you become a customer of ours, you are treated as family, and we will guide you through the process every step of the way. We deal with challenges head on as we realize that projects always have their unforeseen challenges.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.21vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.2118742724097777vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:2.21vh;font-family:'Gucina';"><B>Lets chat about your project needs and what you are trying to achieve – first hour consultation is on us.</B></SPAN></SPAN></DIV></div>
+HTMLText_C3E163CB_A0CD_A34A_41D8_BD9DA5F3150D_mobile.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:2.69vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.564102564102567vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.56vh;font-family:'Gucina';"><B>About Company</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1794871794871806vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:2.18vh;font-family:'Gucina';">We provide excellent craftmanship backed by our one year warranty.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.2vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.794871794871795vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.79vh;font-family:'Gucina';"><B>So many times we have heard horror stories about bad workmanship from other companies or the inability to provide accountability for their work and the quality.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.79vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.794871794871795vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.79vh;font-family:'Gucina';"><B>The difference between us and the rest is that we take pride in our work and treat it as if it was our own. </B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.79vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.794871794871795vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.79vh;font-family:'Gucina';"><B>When you become a customer of ours, you are treated as family, and we will guide you through the process every step of the way. We deal with challenges head on as we realize that projects always have their unforeseen challenges.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.79vh;"><BR STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-size:1.09vh;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.794871794871795vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.79vh;font-family:'Gucina';"><B>Lets chat about your project needs and what you are trying to achieve – first hour consultation is on us.</B></SPAN></SPAN></DIV></div>
+HTMLText_D0026A50_DE12_8C6C_41E6_BA9C6EC88423_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000001vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.33vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.65vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.65vh;font-family:'Bebas Neue Bold';">FLOORPLAN:</SPAN></SPAN></DIV></div>
+HTMLText_D0026A50_DE12_8C6C_41E6_BA9C6EC88423.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000001vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.33vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.65vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.65vh;font-family:'Bebas Neue Bold';">FLOORPLAN:</SPAN></SPAN></DIV></div>
+HTMLText_DC319146_C473_208B_41B4_BDAD25BF866B.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.9699999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.97vmin;font-family:'Montserrat Black';">{{subtitle}}</SPAN></SPAN></DIV></div>
+HTMLText_DC319146_C473_208B_41B4_BDAD25BF866B_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.9699999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.97vmin;font-family:'Montserrat Black';">{{subtitle}}</SPAN></SPAN></DIV></div>
+HTMLText_DA3037D7_C45D_24A9_41C6_11069F8D7AF4.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.6200000000000014vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.62vmin;font-family:'Montserrat Black';">{{subtitle}}</SPAN></SPAN></DIV></div>
+HTMLText_DA3037D7_C45D_24A9_41C6_11069F8D7AF4_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.6200000000000014vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.62vmin;font-family:'Montserrat Black';">{{subtitle}}</SPAN></SPAN></DIV></div>
+HTMLText_7DB2E382_7065_343F_41C2_951F708170F1.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Open Sans Regular Regular';">Emirates Crew Training Centre -Building D</SPAN></SPAN></DIV></div>
+HTMLText_7DB2E382_7065_343F_41C2_951F708170F1_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:8.5px;font-family:'Open Sans Regular Regular';">Emirates Crew Training Centre -Building D</SPAN></SPAN></DIV></div>
+HTMLText_DC317147_C473_2089_41E1_A2A60EF4B565_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 4.5px rgba(0,0,0,1);text-align:left;font-size:4.722222222222222vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.72vmin;font-family:'Gucina';">{{title}}</SPAN></SPAN></DIV></div>
+HTMLText_D9F0B796_C45D_64AB_41C2_9F9C8C6BB833_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 4.5px rgba(0,0,0,1);text-align:left;font-size:6.560000000000006vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.56vmin;font-family:'Gucina';">{{title}}</SPAN></SPAN></DIV></div>
+HTMLText_DC317147_C473_2089_41E1_A2A60EF4B565.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 9px rgba(0,0,0,1);text-align:left;font-size:4.370000000000012vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:4.37vmin;font-family:'Gucina';">{{title}}</SPAN></SPAN></DIV></div>
+HTMLText_D9F0B796_C45D_64AB_41C2_9F9C8C6BB833.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 9px rgba(0,0,0,1);text-align:left;font-size:6.560000000000006vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:6.56vmin;font-family:'Gucina';">{{title}}</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Ravens view
